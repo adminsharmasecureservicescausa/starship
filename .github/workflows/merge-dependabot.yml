@@ -1,7 +1,5 @@
 name: Auto-merge Dependabot PRs
-on:
-  schedule:
-    - cron: "0 * * * *"
+on: workflow_dispatch
 jobs:
   auto_merge:
     if: (github.event_name == 'schedule' && github.repository == 'starship/starship') || (github.event_name != 'schedule')

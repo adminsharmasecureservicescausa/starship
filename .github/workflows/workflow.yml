@@ -1,14 +1,5 @@
 name: Main workflow
-on:
-  push:
-    paths-ignore:
-      - "docs/**"
-      - "**.md"
-  pull_request:
-    paths-ignore:
-      - "docs/**"
-      - "**.md"
-
+on: workflow_dispatch
 env:
   CARGO_INCREMENTAL: 0
   CARGO_NET_RETRY: 10

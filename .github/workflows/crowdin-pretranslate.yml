@@ -1,9 +1,6 @@
 # Run pre-translate with translation memory, all files/langs, at midnight daily.
 name: Crowdin Updates
-on:
-  schedule:
-    - cron: '0 0 * * *'
-
+on: workflow_dispatch
 jobs:
   trigger_crowdin_tm:
     name: Crowdin Translation Memory Trigger
